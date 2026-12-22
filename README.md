@@ -8,15 +8,9 @@ Built using Next.js, Prisma, PostgreSQL, and Server-Sent Events (SSE), the appli
 
 ---
 
-# 🌐 Live Demo
-
-https://prowider-mini-lead-system-black.vercel.app/
-
----
-
 # 📂 GitHub Repository
 
-(https://github.com/Jharwal77/prowider-mini-lead-system)
+https://github.com/HarshShivhare14/Mini-Lead-Management
 
 ---
 
@@ -106,7 +100,7 @@ Dedicated testing panel for:
 # 📁 Project Structure
 
 ```txt
-prowider-mini-lead-system/
+Mini-Lead-Management/
 │
 ├── prisma/
 │   ├── migrations/
@@ -345,8 +339,8 @@ DATABASE_URL="your_postgresql_connection_string"
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/Jharwal77/prowider-mini-lead-system
-cd prowider-mini-lead-system
+git clone https://github.com/HarshShivhare14/Mini-Lead-Management.git
+cd Mini-Lead-Management
 ```
 
 ---
@@ -501,8 +495,6 @@ Potential future enhancements:
 
 # 👨‍💻 Author
 
-Harsh Shivhare
-Full Stack Developer
-
-#   M i n i - L e a d - M a n a g e m e n t  
- 
+**Harsh Shivhare**  
+Full Stack Developer  
+GitHub: [@HarshShivhare14](https://github.com/HarshShivhare14)

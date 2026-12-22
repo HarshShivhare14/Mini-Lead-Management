@@ -8,6 +8,12 @@ Built using Next.js, Prisma, PostgreSQL, and Server-Sent Events (SSE), the appli
 
 ---
 
+# 🌐 Live Demo
+
+https://mini-lead-management.vercel.app/
+
+---
+
 # 📂 GitHub Repository
 
 https://github.com/HarshShivhare14/Mini-Lead-Management
